@@ -1,4 +1,4 @@
-const CACHE = 'api-app-20261119084421';
+const CACHE = 'api-app-20261123091130';
 const ASSETS = ['./manifest.json', './icon.svg'];
 
 self.addEventListener('install', e => {
